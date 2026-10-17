@@ -16,7 +16,8 @@ router = APIRouter(
     tags=['auth']
 )
 
-SECRET_KEY = 'df6f0d0a3add6756944ce0cc1de56d756d8fb17b309d63704a3224aeb0e375f7'
+import os
+SECRET_KEY = os.getenv('SECRET_KEY', 'df6f0d0a3add6756944ce0cc1de56d756d8fb17b309d63704a3224aeb0e375f7')
 ALGORITHM = 'HS256'
 
 
